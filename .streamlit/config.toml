@@ -1,0 +1,19 @@
+[theme]
+base = "light"
+primaryColor = "#ef6a55"
+backgroundColor = "#f5f2e9"
+secondaryBackgroundColor = "#fffdf7"
+textColor = "#171817"
+borderColor = "#20231f"
+baseRadius = "0px"
+buttonRadius = "0px"
+font = "sans-serif"
+codeFont = "monospace"
+chartCategoricalColors = ["#ef6a55", "#9c83d6", "#168f83", "#c79a00", "#7650ae", "#426fd1"]
+
+[theme.sidebar]
+backgroundColor = "#20231f"
+secondaryBackgroundColor = "#30342f"
+textColor = "#fffdf7"
+primaryColor = "#efc84a"
+borderColor = "#171817"
